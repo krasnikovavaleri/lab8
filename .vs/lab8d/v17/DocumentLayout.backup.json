@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab8\\lab8d\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE827CE2-8DAA-4DF6-8D55-E2E867205DD1}|lab8d\\lab8d.csproj|d:\\\u043B\u0454\u0440\u0430\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u043A\u0440\u043E\u0441\\lab8\\lab8d\\lab8d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE827CE2-8DAA-4DF6-8D55-E2E867205DD1}|lab8d\\lab8d.csproj|solutionrelative:lab8d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE827CE2-8DAA-4DF6-8D55-E2E867205DD1}|lab8d\\lab8d.csproj|D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab8\\lab8d\\lab8d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BE827CE2-8DAA-4DF6-8D55-E2E867205DD1}|lab8d\\lab8d.csproj|solutionrelative:lab8d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab8\\lab8d\\lab8d\\Form1.cs",
+              "RelativeDocumentMoniker": "lab8d\\Form1.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab8\\lab8d\\lab8d\\Form1.cs",
+              "RelativeToolTip": "lab8d\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:51:13.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab8\\lab8d\\lab8d\\Form1.cs",
+              "RelativeDocumentMoniker": "lab8d\\Form1.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab8\\lab8d\\lab8d\\Form1.cs [Design]",
+              "RelativeToolTip": "lab8d\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:49:29.051Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

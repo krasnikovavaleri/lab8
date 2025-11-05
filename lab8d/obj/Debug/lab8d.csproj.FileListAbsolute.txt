@@ -1,0 +1,11 @@
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\bin\Debug\lab8d.exe.config
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\bin\Debug\lab8d.exe
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\bin\Debug\lab8d.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.csproj.AssemblyReference.cache
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.Form1.resources
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.Properties.Resources.resources
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.csproj.GenerateResource.cache
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.csproj.CoreCompileInputs.cache
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.exe
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab8\lab8d\lab8d\obj\Debug\lab8d.exe.config
